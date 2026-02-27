@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  tinyproxy:
+    build: ./tinyproxy
+    container_name: tinyproxy
+    ports:
+      - "8999:8999"
